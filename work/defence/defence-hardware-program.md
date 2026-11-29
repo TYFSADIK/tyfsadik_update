@@ -163,6 +163,8 @@ Six larger builds planned against the MINERVA and IDEaS specs, each published as
 
 - AVEDLEK Testbed: Northern Satellite Ground Station, a satellite ground station shaped by DND's AVEDLEK project: pass prediction from public orbits, a software radio, telemetry decoding, machine-learning anomaly detection and spoofing checks.
 
+- Secure Campus Testbed: Network, Security and Buildings, a three-building campus shaped by DND's National Defence Secure Campus project, built as one system: 802.1X and MAB, redundant firewall cores, WireGuard, Suricata and Wazuh with automatic quarantine, and a facilities service for doors, sensors, inspections and work orders, every failure measured.
+
 - ITI C2 Testbed: Three-Site Resilient Infrastructure, a multi-site lab shaped by DND's ITI in Support of Command and Control project: K3s and Longhorn at each site, a database replicated across sites, failover that never lets two sites write at once, and measured recovery times.
 
 - ICAM Testbed: Identity, Credentials and Access, an identity, credential and access platform shaped by DND's CAF ICAM project: one identity per person and device, MFA, short-lived certificates, attribute-based access to web, servers and badge doors, and a hash-chained audit trail.
