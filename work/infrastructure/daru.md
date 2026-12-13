@@ -1,6 +1,6 @@
 # Daru: Your Logs, Your Hardware, Your SIEM
 
-Written by [Taki Sadik](../../about) · Last updated 2026-11-13 · 15 min read
+Written by [Taki Sadik](../../about) · Last updated 2026-12-13 · 18 min read
 
 An open-source, self-hosted log analytics and SIEM platform in a single Go binary plus ClickHouse. Search, dashboards, alerts, incident triage, syslog, an append-only audit trail, and live packet capture, with no API keys, no cloud, and no per-GB licensing.
 
@@ -566,6 +566,14 @@ Figure 10. TLS terminates at a proxy; Daru and ClickHouse listen only on localho
 
 - Docker Compose: passwords are required, there are no defaults, and Daru is published on localhost only.
 
+- World view: a live 3D globe of public signals and your own connections, behind Daru's login.
+
+- Wi-Fi analysis: 24 wireless tools driven from the page, admin-only and audited.
+
+- AI agents: Hermes and OpenClaw through a gateway with per-agent keys, a spending cap and local models.
+
+- Control center: install, run, configure and update every component and tool from one page.
+
 - Operations: /api/health for liveness, /ready for readiness (ClickHouse reachable), /metrics in Prometheus format, and backup and restore scripts that need only curl and tar.
 
 - Platforms: Linux, macOS, Windows, Raspberry Pi (64-bit, 4 GB+), and Android through Termux.
@@ -583,6 +591,26 @@ Open http://localhost:8088 and sign in as admin.
 ### Send syslog from a Linux server
 
 Then search index=syslog severity=error | stats count by host, app.
+
+## What Is New (November and December 2026)
+
+Since the first write-up, Daru has grown from a SIEM into a home and lab security console. Over 100 commits added:
+
+- World view: a live 3D globe inside Daru (the open-source God's Eye View project) with 39 layers of public signals such as flights, ships, satellites, weather, fires and undersea cables, plus where your own network connects. A side panel searches any place on Earth and shows its address, weather, time and Wikipedia summary, and offers 16 map styles, camera tools, marks and saved views. From other computers the globe is served on its own hostname behind Daru's login, through one-time tickets that close when the user signs out.
+
+- Wi-Fi analysis: a monitor-mode USB adapter becomes a wireless workbench with 24 tools (Aircrack-ng, hcxdumptool, Kismet, Hashcat and more): live scanning, captures, authorized testing and password recovery, a radio kill switch and a jamming detector. It is admin-only, closed to the AI agents, audited, and active tests need an explicit “I own this network” confirmation. The card that carries your internet is never switched.
+
+- Who visits what: Daru can answer DNS for the home network and show which device uses which services (video, music, banking, trackers), keeping several homes apart by their router.
+
+- AI agents and local models: two agents, Hermes and OpenClaw, work on tasks through Daru's AI gateway, which holds a key per agent, keeps a daily spending cap and logs every request. Ollama, llama.cpp and vLLM are installed and run from the page. Agents can never change their own limits, users or scan permissions.
+
+- Control center and Updates: install, start, configure and update every component and tool from one page, with a live system diagram. The Updates tab lists every tool with its installed and newest version and updates them all in one job, behind explicit permission switches.
+
+- Network page and Suricata: risk scoring per device, richer views, and Suricata that follows the network card when its name changes.
+
+- A new look: seven colour themes and any accent colour, a command palette (Ctrl+K), keyboard shortcuts, and layouts that hold up on narrow screens.
+
+Screenshots are from a test install; device names and addresses are example values.
 
 ## Key Features
 

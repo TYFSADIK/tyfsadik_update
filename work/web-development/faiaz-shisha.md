@@ -4,6 +4,8 @@ Written by [Taki Sadik](../../about) · Last updated 2026-10-22 · 9 min read
 
 Multi-page website for a shisha lounge with flavour menu and booking
 
+Replaced in 2026. This 2023 site and its separate flavour page were merged and rebuilt as [Crown Shisha](crown-shisha), now live at [crownshisha.ca](https://crownshisha.ca/). The original repository is archived and kept here as a record of the first version.
+
 ## Overview
 
 Faiaz Shisha is a multi-page website for a shisha lounge that leads with atmosphere. The design uses a deep dark background palette with gold accent colours, layered CSS gradients, and scroll-triggered fade-in animations to create the immersive, ambient feel the business wanted online. The site spans five pages: a hero home page establishing the mood, a flavour menu categorised into fruit, mint, and mixed blends, a photo gallery with a masonry-inspired CSS layout, a booking information page with a validated reservation form, and a contact/location page. JavaScript-powered tabs on the menu page let customers browse by category without leaving the page. CSS IntersectionObserver-triggered animations reveal content as users scroll, reinforcing the atmospheric design direction throughout the experience.
