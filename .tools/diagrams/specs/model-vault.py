@@ -38,11 +38,9 @@ stack = (
 timeline = (
     Timeline("modelvault-timeline", "Build status",
              "From a download script to a public vault with an admin portal, discovery and torrents.")
-    .phase("Mirror script", "first models", "done")
-    .phase("Public site", "catalog, model pages", "done")
+    .phase("Mirror and site", "first models, catalog", "done")
     .phase("Admin portal", "queue, discover", "done")
-    .phase("Explore, hardware, learn", "for visitors", "done")
-    .phase("SEO and torrents", "agents, web seed", "done")
+    .phase("Guides and SEO", "hardware, torrents", "done")
     .phase("Full catalog", "Kimi, Ergo, DeepSeek", "doing")
     .phase("Open source kit", "run your own vault", "next")
 )
