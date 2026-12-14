@@ -1,10 +1,10 @@
 # Projects
 
-Defence technology, homelab infrastructure, web development, games, and applications, 69 projects total.
+Defence technology, homelab infrastructure, web development, games, and applications, 71 projects total.
 
-**Q: Portfolio map (69 projects across 5 sections)**
+**Q: Portfolio map (71 projects across 5 sections)**
 
-A: 70 Projects
+A: 71 Projects
 
 ## Defence & Sovereignty Tech
 
